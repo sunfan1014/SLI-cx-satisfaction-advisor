@@ -27,7 +27,7 @@ LICENSE                          MIT
 
 | 项 | 值 |
 |---|---|
-| version | 8.6.0 |
+| version | 8.9.3 |
 | repo slug | `SLI-cx-satisfaction-advisor` |
 | GitHub | `https://github.com/sunfan1014/SLI-cx-satisfaction-advisor` |
 | Gitee | `https://gitee.com/sunfan1014/SLI` |
