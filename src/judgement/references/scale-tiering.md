@@ -2,7 +2,7 @@
 
 > 本文件配合本专家正文使用。**这是「按需引用」的细则档**：用户提到体量、人数、专职岗、"要不要上系统"时再打开。
 > 正文只留触发条件与一句指路；完整口径、误判清单、各档打法在本文件。
-> 十问自测表见 `ten-question-selfcheck.md`；术语速查见 `glossary-cheatsheet.md`。
+> 十问自测表见 `references/ten-question-selfcheck.md`；术语速查见 `references/glossary-cheatsheet.md`。
 
 ---
 
