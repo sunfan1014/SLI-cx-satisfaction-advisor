@@ -6,7 +6,7 @@
 
 本仓库是「客户体验与满意度管理顾问」的**开源源码**。内容为一整套可读、可改、可自取的方法与附表，核心是「六环自检」——把服务体验拆成发现、定位、派单、处理、验证、评估六环，逐环回答四个问题（有动作吗／有责任人吗／有人回头看吗／结论送回上一环了吗），答不上来的那一格就是断点。
 
-配套附表：六环自检表、十问自测表、成熟度自评、报告模板、对话骨架、术语速查等（共 15 份，见 `src/judgement/references/`）。
+配套附表：六环自检表、十问自测表、成熟度自评、报告模板、对话骨架、术语速查等（共 16 份，见 `src/judgement/references/`）。
 
 ## 目录结构
 
@@ -27,7 +27,7 @@ LICENSE                          MIT
 
 | 项 | 值 |
 |---|---|
-| version | 8.9.3 |
+| version | 8.9.11 |
 | repo slug | `SLI-cx-satisfaction-advisor` |
 | GitHub | `https://github.com/sunfan1014/SLI-cx-satisfaction-advisor` |
 | Gitee | `https://gitee.com/sunfan1014/SLI` |
