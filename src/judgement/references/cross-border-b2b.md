@@ -2,7 +2,7 @@
 
 > 本文件配合本专家正文使用。**这是「按需引用」的场景档**：用户是出口/外贸/跨境业务（或明确提到跨时区、多语言、国际物流、海外仓、境外客服）时再打开。
 > 通用六环框架见正文；本文件只补**跨境特有的断点与判别**。
-> 按组织体量选打法见 `scale-tiering.md`；十问自测表见 `ten-question-selfcheck.md`。
+> 按组织体量选打法见 `references/scale-tiering.md`；十问自测表见 `references/ten-question-selfcheck.md`。
 
 ---
 
