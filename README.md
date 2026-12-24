@@ -12,6 +12,8 @@
 
 方法论主线为「一条闭环 · 四类能力 · 三个底座 · 数智化抓手 · 组织保障」，六环是这条闭环在运营层的执行机制。
 
+无论是 customer experience、customer satisfaction、NPS，还是中文语境下的客户满意度管理，落到日常都要先回答同一个问题：闭环断在哪一环。
+
 ## 怎么读源码
 
 直接打开 `src/judgement/body.md`，按里面的判定顺序走一遍；要填表就把 `src/judgement/references/` 里对应的表打印出来。
